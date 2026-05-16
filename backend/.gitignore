@@ -1,0 +1,14 @@
+# Maven build output
+target/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# Spring devtools / logs
+*.log
+HELP.md
